@@ -3,7 +3,7 @@ P5 — Strings
 Run: python 05_strings.py
 """
 
-driver = "  Jaya Racer  "
+driver = "  Jaya Racer  " # string is like list of characters
 
 # 1. Strings are sequences of characters
 print("First character:", driver[0])
@@ -25,7 +25,7 @@ print("Starts with spaces?", driver.startswith("  "))
 # 4. f-strings: insert values into readable text
 speed = 142.567
 lap = 3
-print(f"Lap {lap}: speed = {speed:.2f} km/h")
+print(f"Lap {lap}: speed = {speed:.2f} km/h") # .2f is precision (2 digits after decimal)
 
 # 5. Strings are immutable
 message = "Trackmania"

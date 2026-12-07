@@ -4,8 +4,19 @@ Run: python 04_core_data_structures.py
 """
 
 # 1. Lists: ordered, mutable collections
+l = [] # this is a empty list
+list2 = [1,1.2,"abc",True,None] # a list may contain whatever datatype( may even be different )
+'''
+a list has two indexing positive and negative
+
+ 0   1   2   3 
+[12, 74, 38, 69]
+ -4  -3  -2  -1
+
+both l[0],l[-4] map to 12
+'''
 lap_times = [63.2, 61.8, 62.5]
-lap_times.append(60.9)
+lap_times.append(60.9) # gets added at the end
 lap_times[0] = 64.0
 print("List:", lap_times)
 print("First lap:", lap_times[0])
@@ -27,7 +38,7 @@ print("Set:", visited_checkpoints)
 print("Visited A?", "A" in visited_checkpoints)
 
 # 4. Dictionaries: key-value mappings
-car = {"speed": 150, "gear": 4, "on_track": True}
+car = {"speed": 150, "gear": 4, "on_track": True} # key should be immutable only
 print("Speed:", car["speed"])
 car["speed"] = 155
 car["boost"] = False

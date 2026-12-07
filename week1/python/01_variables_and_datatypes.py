@@ -29,9 +29,9 @@ By the end, you should be able to:
 # The assignment operator (=) binds the name on the left to
 # the value/expression on the right.
 
-student_name = "Alex"
-age = 19
-height_in_metres = 1.72
+student_name = "Alex" # this is string type usually used for words and sentences
+age = 19 # this is integer used for normal numbers
+height_in_metres = 1.72 # this is float for decimals (can also be used to store integer but we usually dont)
 
 print("Student:", student_name)
 print("Age:", age)
@@ -42,12 +42,20 @@ print("Height:", height_in_metres)
 value = 10
 print("\nvalue =", value, "| type:", type(value))
 
-value = "now I am a string"
+value = "now I am a string" # when u use " " the string should be in single line
+'''
+multi line strings can also be given but those are rarely used
+'''
 print("value =", value, "| type:", type(value))
 
 # Multiple assignment
 x, y, z = 10, 20, 30
 print("\nMultiple assignment:", x, y, z)
+
+''' unlike some languages like c,cpp u can swap two values say x,y by using multiple assignment
+x,y = y,x
+without using another temporary variable
+'''
 
 # Assigning the same value to multiple names
 first_score = second_score = 0
@@ -64,13 +72,13 @@ print("Initial scores:", first_score, second_score)
 lap_time_seconds = 52.8
 number_of_attempts = 3
 
-print("\nLap time:", lap_time_seconds)
+print("\nLap time:", lap_time_seconds) # \n is a special character meant for newline , \t is also special character meant for tab space
 print("Attempts:", number_of_attempts)
 
 # These are different names:
 speed = 100
 Speed = 120
-print("\nspeed:", speed)
+print("\nspeed:", speed) 
 print("Speed:", Speed)
 
 # Examples of invalid names (kept as comments):
@@ -102,8 +110,8 @@ has_checkpoint = True
 # NoneType: represents the absence of a value
 best_lap_time = None
 
-examples = [
-    ("integer", laps_completed),
+examples = [ #this is list a collection of variables,variables can be whatever type
+    ("integer", laps_completed), # this pair here is a type called as tuple
     ("float", top_speed),
     ("string", track_name),
     ("boolean", is_finished),
