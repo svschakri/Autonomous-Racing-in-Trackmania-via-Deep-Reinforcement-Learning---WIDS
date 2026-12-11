@@ -1,5 +1,5 @@
 # Autonomous-Racing-in-Trackmania-via-Deep-Reinforcement-Learning---WIDS
-### Winter in Data Science (WIDS) — Mentorship Project
+### Winter in Data Science (WIDS)
 
 ## 1. Introduction
 
