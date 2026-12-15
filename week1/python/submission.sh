@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-read -rp "Roll number: " roll
+read -rp "Roll number " roll
 
 mkdir "$roll"
 cp ./q*.py "$roll"/
